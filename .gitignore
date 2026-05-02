@@ -1,0 +1,7 @@
+venv/
+quote-app/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
